@@ -1,0 +1,84 @@
+--- PASS: TestCheckpointAlignedPrefill (0.00s)
+CASE n=197 budget=1 mode=stock history=empty step=0 reuse=0 prefill=[196] decode=[1 1] selections=0 output=d first=true scores=true rows=2 digest=0bf64f500b2af6512959f7e94cd516d9bcc2afdda01fed5da07699e3dbf7c9ca
+CASE n=197 budget=1 mode=stock history=empty step=1 reuse=196 prefill=[] decode=[1 1] selections=0 output=d first=true scores=true rows=2 digest=0bf64f500b2af6512959f7e94cd516d9bcc2afdda01fed5da07699e3dbf7c9ca
+CASE n=197 budget=1 mode=stock history=donor step=0 reuse=149 prefill=[47] decode=[1 1] selections=0 output=d first=false scores=false rows=2 digest=877069b175e2b6c6a971ef3af954512f512ae1fddf2f3fcf0ab9f796eed77509
+CASE n=197 budget=1 mode=stock history=donor step=1 reuse=196 prefill=[] decode=[1 1] selections=0 output=d first=false scores=false rows=2 digest=877069b175e2b6c6a971ef3af954512f512ae1fddf2f3fcf0ab9f796eed77509
+CASE n=197 budget=1 mode=candidate history=empty step=0 reuse=0 prefill=[196] decode=[1 1] selections=0 output=d first=true scores=true rows=2 digest=0bf64f500b2af6512959f7e94cd516d9bcc2afdda01fed5da07699e3dbf7c9ca
+CASE n=197 budget=1 mode=candidate history=empty step=1 reuse=196 prefill=[] decode=[1 1] selections=0 output=d first=true scores=true rows=2 digest=0bf64f500b2af6512959f7e94cd516d9bcc2afdda01fed5da07699e3dbf7c9ca
+CASE n=197 budget=1 mode=candidate history=donor step=0 reuse=0 prefill=[196] decode=[1 1] selections=0 output=d first=true scores=true rows=2 digest=0bf64f500b2af6512959f7e94cd516d9bcc2afdda01fed5da07699e3dbf7c9ca
+CASE n=197 budget=1 mode=candidate history=donor step=1 reuse=196 prefill=[] decode=[1 1] selections=0 output=d first=true scores=true rows=2 digest=0bf64f500b2af6512959f7e94cd516d9bcc2afdda01fed5da07699e3dbf7c9ca
+CASE n=197 budget=9 mode=stock history=empty step=0 reuse=0 prefill=[196] decode=[8 8 6 5 4 3 2 1 1] selections=7 output=djofnhngk first=true scores=true rows=38 digest=68a31e3447e8933d39cd5220b8e6e4d20e9164976a94cd438e2e49c6857d7041
+CASE n=197 budget=9 mode=stock history=empty step=1 reuse=196 prefill=[] decode=[8 8 6 5 4 3 2 1 1] selections=7 output=djofnhngk first=true scores=true rows=38 digest=68a31e3447e8933d39cd5220b8e6e4d20e9164976a94cd438e2e49c6857d7041
+CASE n=197 budget=9 mode=stock history=donor step=0 reuse=149 prefill=[47] decode=[8 8 6 5 4 3 2 1 1] selections=7 output=djofnhngk first=false scores=false rows=38 digest=be4342ed8bbd2b1e72c00c240d48bcf7e2b1cd908ba903142d6e569b2667cca3
+CASE n=197 budget=9 mode=stock history=donor step=1 reuse=196 prefill=[] decode=[8 8 6 5 4 3 2 1 1] selections=7 output=djofnhngk first=false scores=false rows=38 digest=be4342ed8bbd2b1e72c00c240d48bcf7e2b1cd908ba903142d6e569b2667cca3
+CASE n=197 budget=9 mode=candidate history=empty step=0 reuse=0 prefill=[196] decode=[8 8 6 5 4 3 2 1 1] selections=7 output=djofnhngk first=true scores=true rows=38 digest=68a31e3447e8933d39cd5220b8e6e4d20e9164976a94cd438e2e49c6857d7041
+CASE n=197 budget=9 mode=candidate history=empty step=1 reuse=196 prefill=[] decode=[8 8 6 5 4 3 2 1 1] selections=7 output=djofnhngk first=true scores=true rows=38 digest=68a31e3447e8933d39cd5220b8e6e4d20e9164976a94cd438e2e49c6857d7041
+CASE n=197 budget=9 mode=candidate history=donor step=0 reuse=0 prefill=[196] decode=[8 8 6 5 4 3 2 1 1] selections=7 output=djofnhngk first=true scores=true rows=38 digest=68a31e3447e8933d39cd5220b8e6e4d20e9164976a94cd438e2e49c6857d7041
+CASE n=197 budget=9 mode=candidate history=donor step=1 reuse=196 prefill=[] decode=[8 8 6 5 4 3 2 1 1] selections=7 output=djofnhngk first=true scores=true rows=38 digest=68a31e3447e8933d39cd5220b8e6e4d20e9164976a94cd438e2e49c6857d7041
+CASE n=197 budget=16 mode=stock history=empty step=0 reuse=0 prefill=[196] decode=[8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=14 output=djofnhngkqiofkbh first=true scores=true rows=93 digest=b34c3546630680072e4d8d445c0f5e811de76b685d57898d74da09ffd340c575
+CASE n=197 budget=16 mode=stock history=empty step=1 reuse=196 prefill=[] decode=[8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=14 output=djofnhngkqiofkbh first=true scores=true rows=93 digest=b34c3546630680072e4d8d445c0f5e811de76b685d57898d74da09ffd340c575
+CASE n=197 budget=16 mode=stock history=donor step=0 reuse=149 prefill=[47] decode=[8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=14 output=djofnhngkqiofkbh first=false scores=false rows=93 digest=127bd32e35ed73947384faca7dbe2fb613bdb9f85a76c98c1a7944524bbfe8c3
+CASE n=197 budget=16 mode=stock history=donor step=1 reuse=196 prefill=[] decode=[8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=14 output=djofnhngkqiofkbh first=false scores=false rows=93 digest=127bd32e35ed73947384faca7dbe2fb613bdb9f85a76c98c1a7944524bbfe8c3
+CASE n=197 budget=16 mode=candidate history=empty step=0 reuse=0 prefill=[196] decode=[8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=14 output=djofnhngkqiofkbh first=true scores=true rows=93 digest=b34c3546630680072e4d8d445c0f5e811de76b685d57898d74da09ffd340c575
+CASE n=197 budget=16 mode=candidate history=empty step=1 reuse=196 prefill=[] decode=[8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=14 output=djofnhngkqiofkbh first=true scores=true rows=93 digest=b34c3546630680072e4d8d445c0f5e811de76b685d57898d74da09ffd340c575
+CASE n=197 budget=16 mode=candidate history=donor step=0 reuse=0 prefill=[196] decode=[8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=14 output=djofnhngkqiofkbh first=true scores=true rows=93 digest=b34c3546630680072e4d8d445c0f5e811de76b685d57898d74da09ffd340c575
+CASE n=197 budget=16 mode=candidate history=donor step=1 reuse=196 prefill=[] decode=[8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=14 output=djofnhngkqiofkbh first=true scores=true rows=93 digest=b34c3546630680072e4d8d445c0f5e811de76b685d57898d74da09ffd340c575
+CASE n=2340 budget=1 mode=stock history=empty step=0 reuse=0 prefill=[2048 291] decode=[1 1] selections=0 output=m first=true scores=true rows=2 digest=6fcfe06d4fde0bde755771c850bf6045fce547b3df74c1cdba4077435011dcc8
+WARN restore_failed offset=2336
+CASE n=2340 budget=1 mode=stock history=empty step=1 reuse=0 prefill=[2048 291] decode=[1 1] selections=0 output=m first=true scores=true rows=2 digest=6fcfe06d4fde0bde755771c850bf6045fce547b3df74c1cdba4077435011dcc8
+CASE n=2340 budget=1 mode=stock history=donor step=0 reuse=149 prefill=[2048 142] decode=[1 1] selections=0 output=m first=false scores=false rows=2 digest=7465d6b74ea40d93687a8f2b06c2820e90801f95ab6e1622a875d776767b5323
+WARN restore_failed offset=2336
+CASE n=2340 budget=1 mode=stock history=donor step=1 reuse=0 prefill=[2048 291] decode=[1 1] selections=0 output=m first=true scores=true rows=2 digest=6fcfe06d4fde0bde755771c850bf6045fce547b3df74c1cdba4077435011dcc8
+CASE n=2340 budget=1 mode=candidate history=empty step=0 reuse=0 prefill=[2048 291] decode=[1 1] selections=0 output=m first=true scores=true rows=2 digest=6fcfe06d4fde0bde755771c850bf6045fce547b3df74c1cdba4077435011dcc8
+CASE n=2340 budget=1 mode=candidate history=empty step=1 reuse=2339 prefill=[] decode=[1 1] selections=0 output=m first=true scores=true rows=2 digest=6fcfe06d4fde0bde755771c850bf6045fce547b3df74c1cdba4077435011dcc8
+CASE n=2340 budget=1 mode=candidate history=donor step=0 reuse=0 prefill=[2048 291] decode=[1 1] selections=0 output=m first=true scores=true rows=2 digest=6fcfe06d4fde0bde755771c850bf6045fce547b3df74c1cdba4077435011dcc8
+CASE n=2340 budget=1 mode=candidate history=donor step=1 reuse=2339 prefill=[] decode=[1 1] selections=0 output=m first=true scores=true rows=2 digest=6fcfe06d4fde0bde755771c850bf6045fce547b3df74c1cdba4077435011dcc8
+CASE n=2340 budget=9 mode=stock history=empty step=0 reuse=0 prefill=[2048 291] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+WARN restore_failed offset=2336
+CASE n=2340 budget=9 mode=stock history=empty step=1 reuse=0 prefill=[2048 291] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+CASE n=2340 budget=9 mode=stock history=donor step=0 reuse=149 prefill=[2048 142] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=false scores=false rows=45 digest=f56988c05913466a162904a227124faed5f961a64bac9c319acbf752c303f4fc
+WARN restore_failed offset=2336
+CASE n=2340 budget=9 mode=stock history=donor step=1 reuse=0 prefill=[2048 291] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+CASE n=2340 budget=9 mode=candidate history=empty step=0 reuse=0 prefill=[2048 291] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+CASE n=2340 budget=9 mode=candidate history=empty step=1 reuse=2339 prefill=[] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+CASE n=2340 budget=9 mode=candidate history=donor step=0 reuse=0 prefill=[2048 291] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+CASE n=2340 budget=9 mode=candidate history=donor step=1 reuse=2339 prefill=[] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+CASE n=2340 budget=16 mode=stock history=empty step=0 reuse=0 prefill=[2048 291] decode=[8 8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=15 output=mmmmmmkkkkkkkkkk first=true scores=true rows=101 digest=9e05a66aba01349292c42f38ff8ed641aeb55cb817059ee43a2495242478f7bb
+WARN restore_failed offset=2336
+CASE n=2340 budget=16 mode=stock history=empty step=1 reuse=0 prefill=[2048 291] decode=[8 8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=15 output=mmmmmmkkkkkkkkkk first=true scores=true rows=101 digest=9e05a66aba01349292c42f38ff8ed641aeb55cb817059ee43a2495242478f7bb
+CASE n=2340 budget=16 mode=stock history=donor step=0 reuse=149 prefill=[2048 142] decode=[8 8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=15 output=mmmmmmkkkkkkkkkk first=false scores=false rows=101 digest=87bad214f56d4e06dbeb94e3e1f7754b69f4960d1c523dcf279ef156cce379d1
+WARN restore_failed offset=2336
+CASE n=2340 budget=16 mode=stock history=donor step=1 reuse=0 prefill=[2048 291] decode=[8 8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=15 output=mmmmmmkkkkkkkkkk first=true scores=true rows=101 digest=9e05a66aba01349292c42f38ff8ed641aeb55cb817059ee43a2495242478f7bb
+CASE n=2340 budget=16 mode=candidate history=empty step=0 reuse=0 prefill=[2048 291] decode=[8 8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=15 output=mmmmmmkkkkkkkkkk first=true scores=true rows=101 digest=9e05a66aba01349292c42f38ff8ed641aeb55cb817059ee43a2495242478f7bb
+CASE n=2340 budget=16 mode=candidate history=empty step=1 reuse=2339 prefill=[] decode=[8 8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=15 output=mmmmmmkkkkkkkkkk first=true scores=true rows=101 digest=9e05a66aba01349292c42f38ff8ed641aeb55cb817059ee43a2495242478f7bb
+CASE n=2340 budget=16 mode=candidate history=donor step=0 reuse=0 prefill=[2048 291] decode=[8 8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=15 output=mmmmmmkkkkkkkkkk first=true scores=true rows=101 digest=9e05a66aba01349292c42f38ff8ed641aeb55cb817059ee43a2495242478f7bb
+CASE n=2340 budget=16 mode=candidate history=donor step=1 reuse=2339 prefill=[] decode=[8 8 8 8 8 8 8 8 8 7 6 5 4 3 2 1 1] selections=15 output=mmmmmmkkkkkkkkkk first=true scores=true rows=101 digest=9e05a66aba01349292c42f38ff8ed641aeb55cb817059ee43a2495242478f7bb
+CASE n=23244 budget=9 mode=stock history=empty step=0 reuse=0 prefill=[2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 715] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=43aeb6cb2eafe635696c7248dd7d2090c0f91af4e877542cbe1962e4a2b8cbbf
+WARN restore_failed offset=23240
+CASE n=23244 budget=9 mode=stock history=empty step=1 reuse=0 prefill=[2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 715] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=43aeb6cb2eafe635696c7248dd7d2090c0f91af4e877542cbe1962e4a2b8cbbf
+CASE n=23244 budget=9 mode=stock history=donor step=0 reuse=149 prefill=[2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 566] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=false scores=false rows=45 digest=c3bb269ea0dfa563f82304d73c7f87e0f4d3068771655e2929118cb47382380d
+WARN restore_failed offset=23240
+CASE n=23244 budget=9 mode=stock history=donor step=1 reuse=0 prefill=[2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 715] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=43aeb6cb2eafe635696c7248dd7d2090c0f91af4e877542cbe1962e4a2b8cbbf
+CASE n=23244 budget=9 mode=candidate history=empty step=0 reuse=0 prefill=[2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 715] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=43aeb6cb2eafe635696c7248dd7d2090c0f91af4e877542cbe1962e4a2b8cbbf
+CASE n=23244 budget=9 mode=candidate history=empty step=1 reuse=23243 prefill=[] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=43aeb6cb2eafe635696c7248dd7d2090c0f91af4e877542cbe1962e4a2b8cbbf
+CASE n=23244 budget=9 mode=candidate history=donor step=0 reuse=0 prefill=[2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 715] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=43aeb6cb2eafe635696c7248dd7d2090c0f91af4e877542cbe1962e4a2b8cbbf
+CASE n=23244 budget=9 mode=candidate history=donor step=1 reuse=23243 prefill=[] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=43aeb6cb2eafe635696c7248dd7d2090c0f91af4e877542cbe1962e4a2b8cbbf
+--- PASS: TestColdPrefill20858Fixture (49.50s)
+PLAN n=23244 ends=[2048 4096 6144 8192 10240 12288 14336 16384 18432 20480 22528 23243]
+GUARD lookahead=1 fallback=stock
+--- PASS: TestColdPrefill20858Plan (0.00s)
+DISK n=2340 mode=stock pass=0 reuse=0 widths=[2048 291 8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+DISK n=2340 mode=stock pass=1 reuse=2336 widths=[3 8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=false scores=false rows=45 digest=fafb8c88648267c1eb893b42695b67c64339812402ac7015e2eb3fa66459061f
+DISK n=2340 mode=candidate pass=0 reuse=0 widths=[2048 291 8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+DISK n=2340 mode=candidate pass=1 reuse=2339 widths=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+DISK n=23244 mode=stock pass=0 reuse=0 widths=[2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 715 8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=43aeb6cb2eafe635696c7248dd7d2090c0f91af4e877542cbe1962e4a2b8cbbf
+DISK n=23244 mode=stock pass=1 reuse=23240 widths=[3 8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=false scores=false rows=45 digest=4d27576243572166f7717f49af2074db3635e1286388deda229aaa97ab4fe505
+DISK n=23244 mode=candidate pass=0 reuse=0 widths=[2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 2048 715 8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=43aeb6cb2eafe635696c7248dd7d2090c0f91af4e877542cbe1962e4a2b8cbbf
+DISK n=23244 mode=candidate pass=1 reuse=23243 widths=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=43aeb6cb2eafe635696c7248dd7d2090c0f91af4e877542cbe1962e4a2b8cbbf
+--- PASS: TestColdPrefill20858Disk (20.44s)
+--- PASS: TestPrefillPlan (0.00s)
+--- PASS: TestPrefixCacheAlignedPrefill (0.00s)
+--- PASS: TestPrefixCacheAlignedPrefillReusesCompatibleWidths (0.00s)
+--- PASS: TestPrefixCacheRestoresLastFullPrefillBatch (0.00s)
+--- PASS: TestAdmissionPrefersRestorablePrefillWidth (0.00s)
+PASS

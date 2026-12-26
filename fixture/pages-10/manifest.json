@@ -1,0 +1,19 @@
+{
+  "rows": 10,
+  "dpi": 180,
+  "dimensions": [
+    1530,
+    1980
+  ],
+  "model": "muse-glimmer-1.5:30b",
+  "probe_logprobs": false,
+  "request_sha256": "78f22bed3cac9aa334301d2f2e69d7491aed8298bad5fd4f33cde98af66e56b5",
+  "image_sha256": [
+    "0c1dd51727f7abdba2bc734dc996d0af06ea8155de26ee18a4c7eb4be622c3a7",
+    "8cecdf2f4b92a5ca86420049ab109d35cbb2a38ae208aa4aa91acef6d30f9fa6",
+    "7a5e7290eb976996954dab9c06121adff376a375549040a00dd4e05f44cc5789",
+    "39a4dba7fc7346b29653d0aadc43c520ade1eeeea241828fe728b660be623f3c",
+    "6475f5899e8f32e97525b4cee7251ad8110080d04cad9f05a49342e8fe2710ef",
+    "b59628af4a69adba4bafd607f59f6b15876bd33a91b5acf561d0784cad11bd53"
+  ]
+}

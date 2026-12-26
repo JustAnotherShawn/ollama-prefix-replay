@@ -1,0 +1,97 @@
+BACKEND Metal variant stock
+=== RUN   TestGlimmerReplay20858/197-false-false
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=197 matched=0 cached=0 left=197
+cache hit total=197 matched=197 cached=196 left=1
+=== RUN   TestGlimmerReplay20858/197-false-true
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=153 matched=0 cached=0 left=153
+cache hit total=197 matched=149 cached=149 left=48
+cache hit total=197 matched=197 cached=196 left=1
+=== RUN   TestGlimmerReplay20858/197-true-false
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=197 matched=0 cached=0 left=197
+cache hit total=197 matched=197 cached=196 left=1
+=== RUN   TestGlimmerReplay20858/197-true-true
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=153 matched=0 cached=0 left=153
+cache hit total=197 matched=149 cached=149 left=48
+cache hit total=197 matched=197 cached=196 left=1
+=== RUN   TestGlimmerReplay20858/2287-false-false
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=2287 matched=0 cached=0 left=2287
+WARN restore_failed offset=2283
+cache miss total=2287 matched=2287 cached=0 left=2287
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache hit total=2287 matched=2283 cached=2283 left=4
+=== RUN   TestGlimmerReplay20858/2287-false-true
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=153 matched=0 cached=0 left=153
+cache hit total=2287 matched=149 cached=149 left=2138
+WARN restore_failed offset=2283
+cache miss total=2287 matched=2287 cached=0 left=2287
+=== RUN   TestGlimmerReplay20858/2287-true-false
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=2287 matched=0 cached=0 left=2287
+WARN restore_failed offset=2283
+cache miss total=2287 matched=2287 cached=0 left=2287
+=== RUN   TestGlimmerReplay20858/2287-true-true
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=153 matched=0 cached=0 left=153
+cache hit total=2287 matched=149 cached=149 left=2138
+WARN restore_failed offset=2283
+cache miss total=2287 matched=2287 cached=0 left=2287
+=== RUN   TestGlimmerReplay20858/2340-false-false
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=2340 matched=0 cached=0 left=2340
+WARN restore_failed offset=2336
+cache miss total=2340 matched=2340 cached=0 left=2340
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache hit total=2340 matched=2336 cached=2336 left=4
+=== RUN   TestGlimmerReplay20858/2340-false-true
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=153 matched=0 cached=0 left=153
+cache hit total=2340 matched=149 cached=149 left=2191
+WARN restore_failed offset=2336
+cache miss total=2340 matched=2340 cached=0 left=2340
+=== RUN   TestGlimmerReplay20858/2340-true-false
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=2340 matched=0 cached=0 left=2340
+WARN restore_failed offset=2336
+cache miss total=2340 matched=2340 cached=0 left=2340
+=== RUN   TestGlimmerReplay20858/2340-true-true
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=153 matched=0 cached=0 left=153
+cache hit total=2340 matched=149 cached=149 left=2191
+WARN restore_failed offset=2336
+cache miss total=2340 matched=2340 cached=0 left=2340
+=== RUN   TestGlimmerReplay20858/23244-false-false
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=23244 matched=0 cached=0 left=23244
+WARN restore_failed offset=23240
+cache miss total=23244 matched=23244 cached=0 left=23244
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache hit total=23244 matched=23240 cached=23240 left=4
+=== RUN   TestGlimmerReplay20858/23244-false-true
+Model architecture arch=MuseGlimmerForConditionalGeneration
+Draft model architecture arch=DFlash2DraftModel
+cache miss total=153 matched=0 cached=0 left=153
+cache hit total=23244 matched=149 cached=149 left=23095
+WARN restore_failed offset=23240
+cache miss total=23244 matched=23244 cached=0 left=23244

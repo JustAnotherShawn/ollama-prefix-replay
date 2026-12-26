@@ -1,0 +1,149 @@
+TRACE matched=0 ancestor=0 rewind=0 cold=false
+TRACE before 0 *cache.RotatingKVCache 0
+TRACE before 1 *cache.KVCache 0
+TRACE before 2 *cache.RotatingKVCache 0
+TRACE before 3 *cache.RotatingKVCache 0
+TRACE before 4 *cache.RotatingKVCache 0
+TRACE rewound 0 *cache.RotatingKVCache 0
+TRACE rewound 1 *cache.KVCache 0
+TRACE rewound 2 *cache.RotatingKVCache 0
+TRACE rewound 3 *cache.RotatingKVCache 0
+TRACE rewound 4 *cache.RotatingKVCache 0
+TRACE prealign 0 *cache.RotatingKVCache 0
+TRACE prealign 1 *cache.KVCache 0
+TRACE prealign 2 *cache.RotatingKVCache 0
+TRACE prealign 3 *cache.RotatingKVCache 0
+TRACE prealign 4 *cache.RotatingKVCache 0
+CASE n=2340 budget=9 mode=stock history=empty step=0 reuse=0 prefill=[2048 291] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+TRACE matched=2339 ancestor=2349 rewind=2339 cold=false
+TRACE before 0 *cache.RotatingKVCache 2349
+TRACE before 1 *cache.KVCache 2349
+TRACE before 2 *cache.RotatingKVCache 2349
+TRACE before 3 *cache.RotatingKVCache 2349
+TRACE before 4 *cache.RotatingKVCache 2349
+TRACE rewound 0 *cache.RotatingKVCache 0
+TRACE rewound 1 *cache.KVCache 2339
+TRACE rewound 2 *cache.RotatingKVCache 0
+TRACE rewound 3 *cache.RotatingKVCache 2339
+TRACE rewound 4 *cache.RotatingKVCache 2339
+TRACE snapshot 0 *cache.RotatingKVCache edge=2336 target=2336 ok=true at=2336
+TRACE snapshot 2 *cache.RotatingKVCache edge=2336 target=2336 ok=true at=2336
+TRACE snapshot 0 *cache.RotatingKVCache edge=2349 target=2339 ok=false at=2336
+TRACE prealign 0 *cache.RotatingKVCache 2336
+TRACE prealign 1 *cache.KVCache 2339
+TRACE prealign 2 *cache.RotatingKVCache 2336
+TRACE prealign 3 *cache.RotatingKVCache 2339
+TRACE prealign 4 *cache.RotatingKVCache 2339
+TRACE aligning 1 *cache.KVCache 2339 to 2336
+TRACE aligning 3 *cache.RotatingKVCache 2339 to 2336
+TRACE failed *cache.RotatingKVCache 2339 -> 2336
+CASE n=2340 budget=9 mode=stock history=empty step=1 reuse=0 prefill=[2048 291] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+TRACE matched=0 ancestor=0 rewind=0 cold=true
+TRACE before 0 *cache.RotatingKVCache 0
+TRACE before 1 *cache.KVCache 0
+TRACE before 2 *cache.RotatingKVCache 0
+TRACE before 3 *cache.RotatingKVCache 0
+TRACE before 4 *cache.RotatingKVCache 0
+TRACE rewound 0 *cache.RotatingKVCache 0
+TRACE rewound 1 *cache.KVCache 0
+TRACE rewound 2 *cache.RotatingKVCache 0
+TRACE rewound 3 *cache.RotatingKVCache 0
+TRACE rewound 4 *cache.RotatingKVCache 0
+TRACE prealign 0 *cache.RotatingKVCache 0
+TRACE prealign 1 *cache.KVCache 0
+TRACE prealign 2 *cache.RotatingKVCache 0
+TRACE prealign 3 *cache.RotatingKVCache 0
+TRACE prealign 4 *cache.RotatingKVCache 0
+CASE n=2340 budget=9 mode=candidate history=empty step=0 reuse=0 prefill=[2048 291] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+TRACE matched=2339 ancestor=2339 rewind=2339 cold=true
+TRACE before 0 *cache.RotatingKVCache 2349
+TRACE before 1 *cache.KVCache 2349
+TRACE before 2 *cache.RotatingKVCache 2349
+TRACE before 3 *cache.RotatingKVCache 2349
+TRACE before 4 *cache.RotatingKVCache 2349
+TRACE rewound 0 *cache.RotatingKVCache 0
+TRACE rewound 1 *cache.KVCache 2339
+TRACE rewound 2 *cache.RotatingKVCache 0
+TRACE rewound 3 *cache.RotatingKVCache 2339
+TRACE rewound 4 *cache.RotatingKVCache 2339
+TRACE snapshot 0 *cache.RotatingKVCache edge=2048 target=2048 ok=true at=2048
+TRACE snapshot 2 *cache.RotatingKVCache edge=2048 target=2048 ok=true at=2048
+TRACE snapshot 0 *cache.RotatingKVCache edge=2336 target=2336 ok=true at=2336
+TRACE snapshot 2 *cache.RotatingKVCache edge=2336 target=2336 ok=true at=2336
+TRACE snapshot 0 *cache.RotatingKVCache edge=2339 target=2339 ok=true at=2339
+TRACE snapshot 2 *cache.RotatingKVCache edge=2339 target=2339 ok=true at=2339
+TRACE prealign 0 *cache.RotatingKVCache 2339
+TRACE prealign 1 *cache.KVCache 2339
+TRACE prealign 2 *cache.RotatingKVCache 2339
+TRACE prealign 3 *cache.RotatingKVCache 2339
+TRACE prealign 4 *cache.RotatingKVCache 2339
+CASE n=2340 budget=9 mode=candidate history=empty step=1 reuse=2339 prefill=[] decode=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+TRACE matched=0 ancestor=0 rewind=0 cold=false
+TRACE before 0 *cache.RotatingKVCache 0
+TRACE before 1 *cache.KVCache 0
+TRACE before 2 *cache.RotatingKVCache 0
+TRACE before 3 *cache.RotatingKVCache 0
+TRACE before 4 *cache.RotatingKVCache 0
+TRACE rewound 0 *cache.RotatingKVCache 0
+TRACE rewound 1 *cache.KVCache 0
+TRACE rewound 2 *cache.RotatingKVCache 0
+TRACE rewound 3 *cache.RotatingKVCache 0
+TRACE rewound 4 *cache.RotatingKVCache 0
+TRACE prealign 0 *cache.RotatingKVCache 0
+TRACE prealign 1 *cache.KVCache 0
+TRACE prealign 2 *cache.RotatingKVCache 0
+TRACE prealign 3 *cache.RotatingKVCache 0
+TRACE prealign 4 *cache.RotatingKVCache 0
+DISK n=2340 mode=stock pass=0 reuse=0 widths=[2048 291 8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+TRACE matched=2336 ancestor=2336 rewind=2336 cold=false
+TRACE before 0 *cache.RotatingKVCache 2336
+TRACE before 1 *cache.KVCache 2336
+TRACE before 2 *cache.RotatingKVCache 2336
+TRACE before 3 *cache.RotatingKVCache 2336
+TRACE before 4 *cache.RotatingKVCache 2336
+TRACE rewound 0 *cache.RotatingKVCache 2336
+TRACE rewound 1 *cache.KVCache 2336
+TRACE rewound 2 *cache.RotatingKVCache 2336
+TRACE rewound 3 *cache.RotatingKVCache 2336
+TRACE rewound 4 *cache.RotatingKVCache 2336
+TRACE prealign 0 *cache.RotatingKVCache 2336
+TRACE prealign 1 *cache.KVCache 2336
+TRACE prealign 2 *cache.RotatingKVCache 2336
+TRACE prealign 3 *cache.RotatingKVCache 2336
+TRACE prealign 4 *cache.RotatingKVCache 2336
+DISK n=2340 mode=stock pass=1 reuse=2336 widths=[3 8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=false scores=false rows=45 digest=fafb8c88648267c1eb893b42695b67c64339812402ac7015e2eb3fa66459061f
+TRACE matched=0 ancestor=0 rewind=0 cold=true
+TRACE before 0 *cache.RotatingKVCache 0
+TRACE before 1 *cache.KVCache 0
+TRACE before 2 *cache.RotatingKVCache 0
+TRACE before 3 *cache.RotatingKVCache 0
+TRACE before 4 *cache.RotatingKVCache 0
+TRACE rewound 0 *cache.RotatingKVCache 0
+TRACE rewound 1 *cache.KVCache 0
+TRACE rewound 2 *cache.RotatingKVCache 0
+TRACE rewound 3 *cache.RotatingKVCache 0
+TRACE rewound 4 *cache.RotatingKVCache 0
+TRACE prealign 0 *cache.RotatingKVCache 0
+TRACE prealign 1 *cache.KVCache 0
+TRACE prealign 2 *cache.RotatingKVCache 0
+TRACE prealign 3 *cache.RotatingKVCache 0
+TRACE prealign 4 *cache.RotatingKVCache 0
+DISK n=2340 mode=candidate pass=0 reuse=0 widths=[2048 291 8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+TRACE matched=2339 ancestor=2339 rewind=2339 cold=true
+TRACE before 0 *cache.RotatingKVCache 2339
+TRACE before 1 *cache.KVCache 2339
+TRACE before 2 *cache.RotatingKVCache 2339
+TRACE before 3 *cache.RotatingKVCache 2339
+TRACE before 4 *cache.RotatingKVCache 2339
+TRACE rewound 0 *cache.RotatingKVCache 2339
+TRACE rewound 1 *cache.KVCache 2339
+TRACE rewound 2 *cache.RotatingKVCache 2339
+TRACE rewound 3 *cache.RotatingKVCache 2339
+TRACE rewound 4 *cache.RotatingKVCache 2339
+TRACE prealign 0 *cache.RotatingKVCache 2339
+TRACE prealign 1 *cache.KVCache 2339
+TRACE prealign 2 *cache.RotatingKVCache 2339
+TRACE prealign 3 *cache.RotatingKVCache 2339
+TRACE prealign 4 *cache.RotatingKVCache 2339
+DISK n=2340 mode=candidate pass=1 reuse=2339 widths=[8 8 7 6 5 4 3 2 1 1] selections=8 output=mmmmmmkkk first=true scores=true rows=45 digest=b72b6f2fda074485b3e927416c77efcc9eefe5e714620bb2c42d22a752b73910
+PASS

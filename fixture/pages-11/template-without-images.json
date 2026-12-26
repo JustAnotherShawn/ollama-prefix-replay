@@ -1,0 +1,76 @@
+{
+  "format": {
+    "additionalProperties": false,
+    "properties": {
+      "currency": {
+        "type": "string"
+      },
+      "page_totals": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "page": {
+              "type": "integer"
+            },
+            "total": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "page",
+            "total"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "statement_id": {
+        "type": "string"
+      },
+      "transactions": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "amount": {
+              "type": "number"
+            },
+            "date": {
+              "type": "string"
+            },
+            "reference": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "reference",
+            "date",
+            "amount"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      }
+    },
+    "required": [
+      "statement_id",
+      "currency",
+      "page_totals"
+    ],
+    "type": "object"
+  },
+  "keep_alive": "30m",
+  "messages": [
+    {
+      "content": "Extract this six-page fictional ledger into the specified JSON. Include every transaction in page and row order with its exact reference, ISO date and signed USD amount. Include all six page totals in order. Keep each number in dollars, including the cents. Never count summaries or balances as transactions. Copy the statement ID and currency.",
+      "role": "user"
+    }
+  ],
+  "model": "muse-glimmer-1.5:30b",
+  "options": {
+    "num_ctx": 32768,
+    "num_predict": 8192,
+    "temperature": 0
+  },
+  "stream": false,
+  "think": false
+}

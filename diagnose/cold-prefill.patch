@@ -1,0 +1,88 @@
+--- a/mlxrunner/model/glimmer/glimmer.go
++++ b/mlxrunner/model/glimmer/glimmer.go
+@@ -20,6 +20,9 @@
+ }
+ 
+ var _ model.Model = (*Model)(nil)
++
++// PreserveColdPrefill requests the same prefill widths before and after a cache hit.
++func (*Model) PreserveColdPrefill() {}
+ 
+ // Config holds the decoder and vision fields from an Glimmer configuration.
+ type Config struct {
+--- a/mlxrunner/prefix_cache.go
++++ b/mlxrunner/prefix_cache.go
+@@ -56,6 +56,7 @@
+ 	// their own slot; trie keys pack each token with its look-ahead (see key).
+ 	draftLookahead int
+ 	alignPrefill   bool
++	coldPrefill    bool
+ }
+ 
+ // pendingSnapshot is a snapshot scheduled to be taken during prefill.
+@@ -223,7 +224,17 @@
+ 	return eff
+ }
+ 
++// A width tag occupies the same bits as the draft lookahead. Leave drafts
++// that require those bits on their original path.
++func (c *prefixCache) configureColdPrefill(m any) {
++	_, preserve := m.(interface{ PreserveColdPrefill() })
++	c.coldPrefill = preserve && c.draftLookahead == 0
++}
++
+ func (c *prefixCache) prefillPlan(length int, items []mediaItem) prefillPlan {
++	if c.coldPrefill {
++		return planPrefillWithOffsets(length, items, nil)
++	}
+ 	if !c.alignPrefill {
+ 		return nil
+ 	}
+--- a/mlxrunner/pipeline.go
++++ b/mlxrunner/pipeline.go
+@@ -30,8 +30,12 @@
+ type prefillPlan []int
+ 
+ func planPrefill(length int, items []mediaItem) prefillPlan {
++	return planPrefillWithOffsets(length, items, prefillSnapshotOffsets(length))
++}
++
++// With no extra split points, follow the ordinary cold cursor, including media.
++func planPrefillWithOffsets(length int, items []mediaItem, offsets []int) prefillPlan {
+ 	end := length - 1 // leave the decode seed
+-	offsets := prefillSnapshotOffsets(length)
+ 	for i, offset := range offsets {
+ 		offsets[i] = prefillSnapshotOffset(items, offset, 0)
+ 	}
+@@ -93,6 +97,11 @@
+ 			offsets = append(offsets, end)
+ 			break
+ 		}
++	}
++	// Restoring from inside the final prefill chunk changes its shape.
++	// Preserve the state immediately before the decode seed for exact repeats.
++	if s.cache.coldPrefill && len(s.prefill) > 0 {
++		offsets = append(offsets, len(s.inputs)-1)
+ 	}
+ 	s.schedulePrefillSnapshots(offsets)
+ }
+--- a/mlxrunner/runner.go
++++ b/mlxrunner/runner.go
+@@ -244,6 +244,7 @@
+ 		r.cache = newPrefixCache(slices.Concat(caches, draftCaches))
+ 		r.Sampler = sample.New(r.contextLength)
+ 		r.spec = newSpeculation(r, pipelineSlot, draftModel, caches, draftCaches)
++		r.cache.configureColdPrefill(m)
+ 		var capacity int
+ 		if r.parallel <= 0 && mlx.MetalIsAvailable() {
+ 			capacity = parallelContextLength(r.contextLength, r.parallelContext)
+--- a/mlxrunner/scheduler.go
++++ b/mlxrunner/scheduler.go
+@@ -487,6 +487,7 @@
+ 			slot.speculation = newSpeculation(s.r, slot.id, s.r.spec.draft, targets, draft)
+ 			slot.cache.draftLookahead = s.r.cache.draftLookahead
+ 		}
++		slot.cache.configureColdPrefill(s.r.Model)
+ 		s.slots[best] = slot
+ 	}
+ 	req := &batchRequest{request: request}

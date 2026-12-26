@@ -1,0 +1,4 @@
+PASS 10 transactions, 6 totals, 6 repeatable 1530x1980 PNGs, request sha256 78f22bed3cac9aa334301d2f2e69d7491aed8298bad5fd4f33cde98af66e56b5, offline scoring controls
+PASS 11 transactions, 6 totals, 6 repeatable 1530x1980 PNGs, request sha256 397adc4fa5a3ad9c4db6216533a38c04cc4bc28607e4845f24bcb56434421a6d, offline scoring controls
+PASS mocked loopback transport and rejected redirect, no socket opened
+PASS three explicit log-count examples, no API calls

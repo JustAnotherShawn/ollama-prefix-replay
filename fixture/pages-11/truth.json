@@ -1,0 +1,87 @@
+{
+  "statement_id": "SYN-2601-B",
+  "currency": "USD",
+  "transactions": [
+    {
+      "reference": "LX-031",
+      "date": "2026-01-02",
+      "amount": 120.05
+    },
+    {
+      "reference": "LX-032",
+      "date": "2026-01-04",
+      "amount": -1.75
+    },
+    {
+      "reference": "LX-033",
+      "date": "2026-01-06",
+      "amount": 304.28
+    },
+    {
+      "reference": "LX-034",
+      "date": "2026-01-08",
+      "amount": 49.0
+    },
+    {
+      "reference": "LX-035",
+      "date": "2026-01-10",
+      "amount": 3.09
+    },
+    {
+      "reference": "LX-036",
+      "date": "2026-01-12",
+      "amount": 802.1
+    },
+    {
+      "reference": "LX-037",
+      "date": "2026-01-14",
+      "amount": -28.99
+    },
+    {
+      "reference": "LX-038",
+      "date": "2026-01-16",
+      "amount": 78.8
+    },
+    {
+      "reference": "LX-039",
+      "date": "2026-01-18",
+      "amount": 59.11
+    },
+    {
+      "reference": "LX-040",
+      "date": "2026-01-20",
+      "amount": -120.01
+    },
+    {
+      "reference": "LX-041",
+      "date": "2026-01-22",
+      "amount": 9.01
+    }
+  ],
+  "page_totals": [
+    {
+      "page": 1,
+      "total": 118.3
+    },
+    {
+      "page": 2,
+      "total": 353.28
+    },
+    {
+      "page": 3,
+      "total": 805.19
+    },
+    {
+      "page": 4,
+      "total": 49.81
+    },
+    {
+      "page": 5,
+      "total": -60.9
+    },
+    {
+      "page": 6,
+      "total": 9.01
+    }
+  ]
+}
